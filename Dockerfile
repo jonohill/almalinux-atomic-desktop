@@ -2,7 +2,7 @@ ARG IMAGE_BASE=quay.io/almalinuxorg/almalinux-bootc
 
 # This points to the very latest
 # It's mainly here to cause rebuilds when renovate updates it
-ARG IMAGE_TAG=10@sha256:d89312ce44128423c0bb982525b1eb863a150cf4a3d0fefd579f95483a28a379
+ARG IMAGE_TAG=10@sha256:883cec05fa46a443476388685f35becef7d2debb8e6de0498ac4619314809cc5
 
 FROM ${IMAGE_BASE}:${IMAGE_TAG}
 
